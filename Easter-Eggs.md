@@ -3,9 +3,9 @@
 * Terrible Feature
 * RR
 # How to Enable
-* ### Terrible Feature and RR:
+* ### Terrible Feature and RR
   Click the logo in the popup 5 times and search for the desired easter egg
-* ### Clicker:
+* ### Clicker
   Click the logo 10 times. To disable clicker just close the popup and reopen it
 
 
