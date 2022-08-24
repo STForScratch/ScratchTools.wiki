@@ -1,0 +1,1 @@
+Need help? Ask the developers [here](https://scratchtools.app/discord) on the official Discord server!
