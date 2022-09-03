@@ -1,0 +1,2 @@
+# Wiki
+Please make sure to contribute positively with relevant and appropriate information! We want to make sure that the Wiki is helpful for all ScratchTools developers and users, and we would love your support in doing so!
