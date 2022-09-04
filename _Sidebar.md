@@ -1,2 +1,2 @@
-# About
-Please make sure to contribute positively with relevant and appropriate information! We want to make sure that the Wiki is helpful for all ScratchTools developers and users, and we would love your support in doing so!
+# Feature Update List
+This is a list of all the updates in ScratchTools that brought new features! If you need to see when a feature was added, don't worry it is timestamped!
